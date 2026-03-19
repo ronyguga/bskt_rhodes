@@ -1,0 +1,62 @@
+site_name: Rhodes Basketball Academy
+site_description: Rhodes Basketball Academy Training - Drills, Techniques & Workouts
+
+docs_dir: docs
+site_dir: _site
+
+use_directory_urls: false
+
+theme:
+  name: material
+  palette:
+    scheme: slate
+    primary: indigo
+    accent: cyan
+  font:
+    text: Roboto
+    code: Roboto Mono
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - toc.integrate
+    - search.highlight
+  icon:
+    logo: material/basketball
+
+extra_css:
+  - extra.css
+
+markdown_extensions:
+  - tables
+  - toc:
+      permalink: true
+  - attr_list
+  - md_in_html
+
+plugins:
+  - search
+
+nav:
+  - Home: index.md
+  - Ball Handling:
+    - Program: ball-handling/index.md
+    - Drills: ball-handling-2/index.md
+  - Shooting: shooting/index.md
+  - Finishing: finishes/index.md
+  - Footwork: footwork/index.md
+  - Driving: driving/index.md
+  - Triple Threat: triple-threat/index.md
+  - Ball Screens: screens/index.md
+  - Playing Low & Shifty: playing-low/index.md
+  - Rhythm: rhythm/index.md
+  - Defense: defense/index.md
+  - Basketball IQ: iq/index.md
+  - Elite Moves: elite-moves/index.md
+  - Heavy Ball: heavy-ball/index.md
+  - Mentality: mentality/index.md
+  - Challenges: challenges/index.md
+  - For Coaches: for-coaches/index.md
+  - Drills for Kids: kids/index.md
+  - Stretching: stretching/index.md

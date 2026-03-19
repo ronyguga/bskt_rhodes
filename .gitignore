@@ -1,0 +1,61 @@
+# MkDocs build output
+_site/
+
+# Generated docs (rebuilt by prepare_docs.py)
+docs/ball-handling/
+docs/ball-handling-2/
+docs/shooting/
+docs/finishes/
+docs/footwork/
+docs/driving/
+docs/triple-threat/
+docs/screens/
+docs/playing-low/
+docs/rhythm/
+docs/defense/
+docs/iq/
+docs/elite-moves/
+docs/heavy-ball/
+docs/mentality/
+docs/challenges/
+docs/for-coaches/
+docs/kids/
+docs/stretching/
+docs/extra.css
+
+# Source HTML files
+*.html
+
+# PageSource folders
+PageSource/
+Page Source/
+
+# Previous extraction outputs
+extracted_drills.json
+extracted_videos.json
+basketball_drills.md
+
+# Previous parsing scripts (kept locally, not needed for site)
+extract_drills_final.py
+extract_videos.js
+extract_videos.ps1
+extract_videos.py
+extract_videos_simple.py
+parse_html.py
+
+# Word docs and PDFs (previous manual exports)
+*.docx
+*.pdf
+~$*
+
+# IDE / system
+.vscode/
+.cursor/
+agent-transcripts/
+terminals/
+mcps/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
